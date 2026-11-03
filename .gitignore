@@ -41,3 +41,8 @@ app-example
 # generated native folders
 /ios
 /android
+
+# Praxis vault state: machine-written, kept on disk, never committed
+/STATE.md
+/TASKS.md
+/TASKS-ARCHIVE.md
